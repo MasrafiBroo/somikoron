@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<!-- Demo / preview version -->
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0e2c5b">
+  <meta name="description" content="সমীকরণ কোচিং সেন্টার — মেধা বিকাশে দৃঢ় প্রত্যয়। ক্যাডেট এন্ড স্কুল কোচিং সেন্টার, কুড়িগ্রাম সদর।">
+  <title>সমীকরণ কোচিং সেন্টার</title>
+  <link rel="icon" href="images/official_logo.webp" type="image/webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header" id="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#home" aria-label="সমীকরণ — হোম">
+        <img src="images/official_logo.webp" alt="সমীকরণ কোচিং সেন্টারের লোগো" class="brand-logo" width="56" height="56">
+        <span class="brand-name">সমীকরণ</span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="মেনু খুলুন" aria-expanded="false" aria-controls="mainNav">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="main-nav" id="mainNav" aria-label="প্রধান নেভিগেশন">
+        <a class="nav-link" href="#home">হোম</a>
+        <a class="nav-link" href="#about">পরিচিতি</a>
+        <a class="nav-link" href="#courses">কোর্সসমূহ</a>
+        <a class="nav-link" href="#program">মডেল টেস্ট</a>
+        <a class="nav-link" href="#services">সেবা</a>
+        <a class="nav-link" href="#founders">প্রতিষ্ঠাতা</a>
+        <a class="nav-link" href="#contact">যোগাযোগ</a>
+        <a class="nav-call" href="tel:01348563165">কল করুন</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- হোম -->
+    <section class="hero" id="home" aria-labelledby="hero-heading">
+      <div class="hero-math" aria-hidden="true">
+        <span>∑</span><span>π</span><span>√</span><span>∫</span><span>x²</span><span>Δ</span><span>θ</span><span>≈</span>
+      </div>
+
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="badge"><span class="badge-dot" aria-hidden="true"></span>ভর্তি চলছে</span>
+          <h1 id="hero-heading"><span class="hero-brand">সমীকরণ</span> কোচিং সেন্টার</h1>
+          <p class="hero-subtitle">ক্যাডেট এন্ড স্কুল কোচিং সেন্টার</p>
+          <p class="hero-tagline">মেধা বিকাশে দৃঢ় প্রত্যয়</p>
+          <p class="hero-line">মুখস্তবিদ্যা নয়, যুক্তি নির্ভর পাঠদান</p>
+          <div class="hero-actions">
+            <a class="btn btn-call" href="tel:01348563165">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2Z"/></svg>কল করুন
+            </a>
+            <a class="btn btn-outline" href="#courses">
+              কোর্সসমূহ দেখুন<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+            </a>
+          </div>
+          <div class="hero-chips">
+            <span class="hero-chip">৩১টি অধ্যায়ভিত্তিক পরীক্ষা</span>
+            <span class="hero-chip">১২টি ফাইনাল মডেল টেস্ট</span>
+            <span class="hero-chip">সলভ ক্লাস</span>
+            <span class="hero-chip">অফলাইন ও অনলাইন</span>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="logo-disc">
+            <img src="images/official_logo.webp" alt="সমীকরণ কোচিং সেন্টারের অফিসিয়াল লোগো" class="hero-logo" width="420" height="420" fetchpriority="high">
+          </div>
+        </div>
+      </div>
+
+      <svg class="hero-wave" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0,64 C240,120 480,8 720,56 C960,104 1200,24 1440,72 L1440,120 L0,120 Z" fill="#ffffff"/>
+      </svg>
+    </section>
+
+    <!-- পরিচিতি -->
+    <section class="section section-about" id="about" aria-labelledby="about-heading">
+      <div class="container narrow">
+        <p class="eyebrow">পরিচিতি</p>
+        <h2 class="section-title" id="about-heading">শিক্ষার ভিত্তি ও সাফল্যের লক্ষ্য</h2>
+        <p class="about-text">
+          শিক্ষার্থীদের একাডেমি ভিত্তি মজবুত করা এবং ক্যাডেট কলেজ ভর্তি পরীক্ষায় সাফল্যের লক্ষ্য নিয়ে কাজ করছে সমীকরণ ক্যাডেট এন্ড স্কুল কোচিং সেন্টার। মুখস্তবিদ্যা নয়, যুক্তি নির্ভর পাঠদান ও নিবিড় তত্ত্বাবধানের মাধ্যমে দক্ষ, নৈতিক ও আত্মবিশ্বাসী শিক্ষার্থী গড়ে তোলাই আমাদের মূল লক্ষ্য।
+        </p>
+      </div>
+    </section>
+
+    <!-- কোর্সসমূহ -->
+    <section class="section section-courses" id="courses" aria-labelledby="courses-heading">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">কোর্সসমূহ</p>
+          <h2 class="section-title" id="courses-heading">আমাদের কোর্সসমূহ</h2>
+        </div>
+        <div class="cards-grid courses-grid">
+          <article class="card course-card reveal">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2 3 7l9 5 9-5-9-5Z"/><path d="m7 10 5 2.8 5-2.8"/><path d="M7 13v3.5c0 1.4 2.2 2.5 5 2.5s5-1.1 5-2.5V13"/></svg>
+            </div>
+            <h3 class="card-title">ক্যাডেট ভর্তি কোচিং</h3>
+            <p class="card-text">বাংলা, ইংরেজি, গণিত ও সাধারণ জ্ঞান; লিখিত ও মৌখিক</p>
+            <p class="batch">সকাল ও বিকাল ব্যাচ</p>
+          </article>
+
+          <article class="card course-card reveal">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 19.5v-14A1.5 1.5 0 0 1 5.5 4H20v16H5.5A1.5 1.5 0 0 0 4 21.5Z"/><path d="M8 8h7"/><path d="M8 12h7"/></svg>
+            </div>
+            <h3 class="card-title">প্রাথমিক (২য়-৫ম শ্রেণি)</h3>
+            <p class="card-text">সকল বিষয়, মৌলিক ভিত্তি গঠন ও সুন্দর হাতের লেখা</p>
+            <p class="batch">সকাল ও বিকাল ব্যাচ</p>
+          </article>
+
+          <article class="card course-card reveal">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6"/><path d="M9 13h6"/><path d="M9 17h6"/></svg>
+            </div>
+            <h3 class="card-title">নিম্ন মাধ্যমিক (৬ষ্ঠ-৮ম শ্রেণি)</h3>
+            <p class="card-text">গণিত, ইংরেজি, বিজ্ঞান ও সকল আবশ্যিক বিষয়</p>
+            <p class="batch">সকাল ও বিকাল ব্যাচ</p>
+          </article>
+
+          <article class="card course-card reveal">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 10 12 5 2 10l10 5 10-5Z"/><path d="M6 12v5c0 0 2.6 2 6 2s6-2 6-2v-5"/></svg>
+            </div>
+            <h3 class="card-title">মাধ্যমিক (৯ম-১০ম শ্রেণি)</h3>
+            <p class="card-text">বিজ্ঞান, মানবিক ও ব্যবসায় শিক্ষা বিভাগ</p>
+            <p class="batch">সকাল ও বিকাল ব্যাচ</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- এসএসসি ২০২৭ মডেল টেস্ট -->
+    <section class="section section-program" id="program" aria-labelledby="program-heading">
+      <div class="container">
+        <div class="program-panel reveal">
+          <div class="program-intro">
+            <p class="eyebrow">বিশেষ আয়োজন</p>
+            <h2 class="section-title" id="program-heading">এসএসসি ২০২৭ মডেল টেস্ট</h2>
+            <p class="program-duration">৩ মাস ব্যাপী</p>
+          </div>
+          <ul class="program-list">
+            <li>৩১টি অধ্যায়ভিত্তিক পরীক্ষা</li>
+            <li>১২টি ফাইনাল মডেল টেস্ট</li>
+            <li>সলভ ক্লাস</li>
+            <li>১ম, ২য় ও ৩য় স্থানের জন্য বিশেষ পুরস্কার</li>
+            <li>কোর্স ফি ১,৫০০ টাকা</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- সেবা -->
+    <section class="section section-services" id="services" aria-labelledby="services-heading">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">সেবা</p>
+          <h2 class="section-title" id="services-heading">আমাদের সেবা</h2>
+        </div>
+        <div class="cards-grid services-grid">
+          <article class="card service-card reveal">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 21h8"/><path d="M12 18v3"/></svg>
+            </div>
+            <h3 class="card-title">অফলাইন/অনলাইন প্রোগ্রাম</h3>
+            <p class="card-text">সরাসরি শ্রেণিকক্ষের পাশাপাশি সুবিধাজনক অনলাইন ক্লাস ও ডিজিটাল সাপোর্টের সুব্যবস্থা।</p>
+          </article>
+
+          <article class="card service-card reveal">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <h3 class="card-title">মেধাবী ও অভিজ্ঞ শিক্ষক</h3>
+            <p class="card-text">বিষয়ভিত্তিক দক্ষ, অভিজ্ঞ ও দায়িতুশীল শিক্ষকমন্ডলী দ্বারা নিবিড় তত্ত্বাবধানে পাঠদান।</p>
+          </article>
+
+          <article class="card service-card reveal">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5Z"/><path d="M8 7h7"/><path d="M8 11h7"/><path d="M8 15h4"/></svg>
+            </div>
+            <h3 class="card-title">মানসম্মত স্টাডি ম্যাটেরিয়ালস</h3>
+            <p class="card-text">অধ্যায়ভিত্তিক সহজবোধ্য লেকচার শিট, সাজেশন ও মানসম্মত অনুশীলন বই প্রদান।</p>
+          </article>
+
+          <article class="card service-card reveal">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="m9 12 2 2 4-4"/></svg>
+            </div>
+            <h3 class="card-title">কনসেপ্ট বেইজড ক্লাস</h3>
+            <p class="card-text">মুখস্তনির্ভরতা পরিহার করে প্রতিটি বিষয়ের মূল ধারণা স্পষ্ট করে পাঠদান।</p>
+          </article>
+
+          <article class="card service-card reveal">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6"/><path d="m9 15 2 2 4-4"/></svg>
+            </div>
+            <h3 class="card-title">ইউনিক এক্সাম সিস্টেম</h3>
+            <p class="card-text">সাপ্তাহিক, মাসিক ও অধ্যায়ভিত্তিক সৃজনশীল ও বহুনির্বাচনী মডেল টেস্ট।</p>
+          </article>
+
+          <article class="card service-card reveal">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2Z"/><path d="M8 9h8"/><path d="M8 13h5"/></svg>
+            </div>
+            <h3 class="card-title">সার্বক্ষণিক (Q&A) সেবা</h3>
+            <p class="card-text">ক্লাসের বাইরেও যেকোনো বিষয়ভিত্তিক সমস্যা সমাধানে শিক্ষকদের সার্বক্ষণিক প্রশ্নোত্তর সহায়তা।</p>
+          </article>
+
+          <article class="card service-card reveal">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg>
+            </div>
+            <h3 class="card-title">Auto SMS রেজাল্ট</h3>
+            <p class="card-text">প্রতিটি পরীক্ষার ফলাফল ও শিক্ষার্থীর উপস্থিতি স্বয়ংক্রিয়ভাবে অভিভাবককে অবহিত করে।</p>
+          </article>
+
+          <article class="card service-card reveal">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 3v18h18"/><path d="m7 15 4-5 3 3 5-7"/></svg>
+            </div>
+            <h3 class="card-title">এক্সাম এনালাইসিস রিপোর্ট</h3>
+            <p class="card-text">শিক্ষার্থীর দুর্বলতা চিহ্নিত করতে প্রতিটি পরীক্ষার বিস্তারিত পারফরম্যান্স বিশ্লেষণ রিপোর্ট।</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- প্রতিষ্ঠাতা -->
+    <section class="section section-founders" id="founders" aria-labelledby="founders-heading">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">প্রতিষ্ঠাতা</p>
+          <h2 class="section-title" id="founders-heading">প্রতিষ্ঠাতা পরিচিতি</h2>
+        </div>
+        <div class="cards-grid founders-grid">
+          <article class="card founder-card reveal">
+            <img src="images/founder_01_Sheikh_Ashik_Rahman.webp" alt="Sheikh Ashik Rahman-এর ছবি" class="founder-photo" width="320" height="320" loading="lazy">
+            <h3 class="founder-name">Sheikh Ashik Rahman</h3>
+            <p class="founder-role">B.Sc. in Civil Engineering, TEC, University of Rajshahi</p>
+          </article>
+
+          <article class="card founder-card reveal">
+            <img src="images/founder_02_Wali_Ul_Ibn_Islam_Ayon.webp" alt="Wali Ul Ibn Islam (Ayon)-এর ছবি" class="founder-photo" width="320" height="320" loading="lazy">
+            <h3 class="founder-name">Wali Ul Ibn Islam (Ayon)</h3>
+            <p class="founder-role">Lecturer, Kurigram City College</p>
+          </article>
+
+          <article class="card founder-card reveal">
+            <img src="images/founder_03_Ahashan_Ali_Koushik.webp" alt="Ahashan Ali (Koushik)-এর ছবি" class="founder-photo" width="320" height="320" loading="lazy">
+            <h3 class="founder-name">Ahashan Ali (Koushik)</h3>
+            <p class="founder-role">B.Sc. Engineering in EEE, BAUST, Saidpur</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- যোগাযোগ -->
+    <section class="section section-contact" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">যোগাযোগ</p>
+          <h2 class="section-title" id="contact-heading">যোগাযোগের তথ্য</h2>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <div class="contact-item">
+              <span class="contact-label">ঠিকানা</span>
+              <p class="contact-value">ঘোষপাড়া, সেবা ক্লিনিক সংলগ্ন, হাসপাতাল রোড, কুড়িগ্রাম সদর।</p>
+            </div>
+            <div class="contact-item">
+              <span class="contact-label">ফোন</span>
+              <a class="contact-phone" href="tel:01348563165">01348-563165</a>
+            </div>
+          </div>
+          <div class="map-card reveal">
+            <iframe
+              class="map-frame"
+              title="সমীকরণ কোচিং সেন্টারের অবস্থান — মানচিত্র"
+              src="https://www.google.com/maps?q=%E0%A6%98%E0%A7%8B%E0%A6%B7%E0%A6%AA%E0%A6%BE%E0%A6%A1%E0%A6%BC%E0%A6%BE%2C%20%E0%A6%B8%E0%A7%87%E0%A6%AC%E0%A6%BE%20%E0%A6%95%E0%A7%8D%E0%A6%B2%E0%A6%BF%E0%A6%A8%E0%A6%BF%E0%A6%95%20%E0%A6%B8%E0%A6%82%E0%A6%B2%E0%A6%97%E0%A7%8D%E0%A6%A8%2C%20%E0%A6%B9%E0%A6%BE%E0%A6%B8%E0%A6%AA%E0%A6%BE%E0%A6%A4%E0%A6%BE%E0%A6%B2%20%E0%A6%B0%E0%A7%8B%E0%A6%A1%2C%20%E0%A6%95%E0%A7%81%E0%A6%A1%E0%A6%BC%E0%A6%BF%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE%20%E0%A6%B8%E0%A6%A6%E0%A6%B0&z=16&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen>
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <img src="images/official_logo.webp" alt="সমীকরণ কোচিং সেন্টারের লোগো" class="footer-logo" width="56" height="56" loading="lazy">
+      <p class="footer-name">সমীকরণ কোচিং সেন্টার</p>
+      <p class="footer-copy">© সমীকরণ কোচিং সেন্টার</p>
+    </div>
+  </footer>
+
+  <a class="mobile-call" href="tel:01348563165">কল করুন</a>
+
+  <script src="script.js"></script>
+</body>
+</html>
